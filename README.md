@@ -2,7 +2,7 @@
 
 ## Tech Stack
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=js,ts,react,vite,angular,nextjs,mui" />
+  <img src="https://skillicons.dev/icons?i=js,ts,react,vite,nextjs,angular,mui" />
   <img src="https://skillicons.dev/icons?i=nodejs,express,prisma,fastapi,firebase,supabase,vercel,godot"/>
   <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql" />
   <img src="https://skillicons.dev/icons?i=php,java,spring,c,linux,arch" />
